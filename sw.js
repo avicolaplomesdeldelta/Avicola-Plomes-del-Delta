@@ -1,4 +1,4 @@
-const CACHE = 'plomes-v165';
+const CACHE = 'plomes-v166';
 const FILES = ['/', './index.html', './app.bundle.js', './firebase-init.js'];
 
 self.addEventListener('install', e => {
